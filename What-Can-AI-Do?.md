@@ -45,3 +45,5 @@ Incorporating AI into your software projects can significantly enhance their fun
 7. **Deployment**: Deploy the AI features and continuously monitor their performance, making improvements as needed.
 
 By following these steps and leveraging the right tools, you can effectively integrate AI into your software projects to create more intelligent and responsive applications.
+
+Part of a longer conversation with ChatGPT.  Full text here - https://chatgpt.com/share/be9bc37c-9a78-4b84-93d1-6ce7e886c213

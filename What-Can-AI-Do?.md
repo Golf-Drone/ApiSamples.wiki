@@ -47,3 +47,5 @@ Incorporating AI into your software projects can significantly enhance their fun
 By following these steps and leveraging the right tools, you can effectively integrate AI into your software projects to create more intelligent and responsive applications.
 
 Part of a longer conversation with ChatGPT.  Full text here - https://chatgpt.com/share/be9bc37c-9a78-4b84-93d1-6ce7e886c213
+
+See also AI reasoning chat - https://chatgpt.com/share/037cdf52-1c75-46fa-96d8-19fa9561d10a
